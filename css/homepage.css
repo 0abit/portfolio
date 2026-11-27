@@ -126,9 +126,126 @@
     position: relative;
     overflow: hidden;
  }
+ .experience{
+    padding: 5rem 5%;
+    background: var(--darker-bg);
+ }
+ .experience h2{
+    font-size: 2.5rem;
+    margin-bottom: 2.5rem;
+    color: var(--text);
+ }
+ .exp-card{
+    padding: 2.5rem;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(0, 180, 216, 0.35);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 30px rgba(0, 180, 216, 0.08);
+ }
+ .exp-badge{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    background: rgba(0, 180, 216, 0.18);
+    color: var(--accent);
+    border: 1px solid rgba(0, 180, 216, 0.45);
+    margin-bottom: 0.8rem;
+ }
+ .exp-card h3{
+    font-size: 1.9rem;
+    color: var(--accent);
+    margin-bottom: 0.3rem;
+ }
+ .exp-company{
+    font-size: 1.05rem;
+    opacity: 0.85;
+    margin-bottom: 1.2rem;
+ }
+ .exp-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-bottom: 1.4rem;
+ }
+ .exp-tags span{
+    background: rgba(0, 180, 216, 0.15);
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid rgba(0, 180, 216, 0.3);
+ }
+ .exp-desc{
+    opacity: 0.9;
+    margin-bottom: 1.2rem;
+    max-width: 900px;
+ }
+ .exp-list{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0.8rem 1.5rem;
+    margin-bottom: 2rem;
+    opacity: 0.85;
+ }
+ .exp-list i{
+    color: var(--accent);
+    margin-right: 0.5rem;
+ }
+ .exp-proof-title{
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+ }
+ .exp-proof-title i{
+    margin-right: 0.5rem;
+ }
+ .exp-gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+ }
+ .exp-gallery-item{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--text);
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 0.8rem;
+    transition: all 0.3s ease;
+ }
+ .exp-gallery-item:hover{
+    border-color: var(--accent);
+    transform: translateY(-4px);
+ }
+ .exp-gallery-item img{
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #0d1117;
+ }
+ .exp-gallery-item span{
+    font-size: 0.88rem;
+    opacity: 0.85;
+ }
  .skills{
     padding: 5rem 5%;
-    background: var(--darker-bg)
+    background: var(--dark-bg)
  }
  .skills-grid{
     display: grid;
@@ -153,6 +270,104 @@
     font-size: 2.5rem;
     color: var(--accent);
     margin-bottom: 1rem;
+ }
+ .certifications{
+    padding: 5rem 5%;
+    background: var(--darker-bg);
+ }
+ .certifications h2{
+    font-size: 2.5rem;
+    margin-bottom: 2.5rem;
+    color: var(--text);
+ }
+ .cert-card{
+    display: grid;
+    grid-template-columns: minmax(280px, 1.1fr) 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding: 2.5rem;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(0, 180, 216, 0.35);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 30px rgba(0, 180, 216, 0.08);
+ }
+ .cert-image-wrap{
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.12);
+ }
+ .cert-img{
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+ }
+ .cert-img:hover{
+    transform: scale(1.02);
+ }
+ .cert-badge{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    background: rgba(0, 180, 216, 0.18);
+    color: var(--accent);
+    border: 1px solid rgba(0, 180, 216, 0.45);
+    margin-bottom: 1rem;
+ }
+ .cert-details h3{
+    font-size: 1.9rem;
+    color: var(--accent);
+    margin-bottom: 0.4rem;
+ }
+ .cert-issuer{
+    opacity: 0.8;
+    margin-bottom: 1.2rem;
+ }
+ .cert-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-bottom: 1.5rem;
+ }
+ .cert-tags span{
+    background: rgba(0, 180, 216, 0.15);
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid rgba(0, 180, 216, 0.3);
+ }
+ .cert-meta{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.8rem;
+    opacity: 0.9;
+ }
+ .cert-meta i{
+    color: var(--accent);
+    margin-right: 0.5rem;
+ }
+ .cert-meta code{
+    background: rgba(255,255,255,0.08);
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: #7dd3fc;
+ }
+ @media (max-width: 900px){
+    .cert-card{
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+    }
  }
  footer{
     background:var(--darker-bg);

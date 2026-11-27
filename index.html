@@ -12,7 +12,9 @@
         <a href ="#home" class = "logo"> Portfolio</a>
         <ul class ="nav-links">
             <li><a href ="#home">Home</a></li>
+            <li><a href ="#experience">Experience</a></li>
             <li><a href ="#skills">Skills</a></li>
+            <li><a href ="#certifications">Certifications</a></li>
             <li><a href ="hobby.html">Hobby</a></li>
             <li><a href ="projects.html">Projects</a></li>
         </ul>
@@ -22,13 +24,66 @@
             <h1> Fullstack Developer <span>Intern</span></h1>
             <h2>Turning ideas into simple, usable web experiences</h2>
             <p>Nguyễn Quang Phát</p>
-            <p class ="highlights">NIIE Student with 3.38/4.0 GPA <br>
+            <p class ="highlights">NIIE Student with 3.36/4.0 GPA <br>
                 Web enthusiast · Problem solver · Board game lover 🎲
             </p>
             <a href = "projects.html" class = "cta-button"> View my projects</a>
         </div>
         <div class ="my-image">
             <img src ="images/download.png" alt = "profile" class = "profile-img">
+        </div>
+    </section>
+    <section id="experience" class="experience">
+        <h2>Work Experience</h2>
+        <div class="exp-card">
+            <div class="exp-header">
+                <div>
+                    <span class="exp-badge">
+                        <i class="fas fa-briefcase"></i> Internship · Mar 2026 – May 2026 (8 Weeks)
+                    </span>
+                    <h3>AI Document Retrieval &amp; R&amp;D Intern</h3>
+                    <p class="exp-company">ETECHS Educational Technology Solutions JSC — Phòng Lab - Etechs</p>
+                </div>
+            </div>
+            <div class="exp-tags">
+                <span>Python</span>
+                <span>PaddleOCR &amp; EasyOCR</span>
+                <span>LlamaParse</span>
+                <span>Groq / Llama API</span>
+                <span>Neo4j Aura</span>
+                <span>MongoDB</span>
+                <span>GitLab</span>
+            </div>
+            <p class="exp-desc">
+                Participated in an exploratory R&amp;D workflow focused on AI document retrieval and structured data enrichment for high school informatics textbook materials.
+            </p>
+            <ul class="exp-list">
+                <li><i class="fas fa-check-circle"></i> Prepared and cleaned scanned textbook pages into structured JSON chunks with subject, grade, volume, and page metadata.</li>
+                <li><i class="fas fa-check-circle"></i> Evaluated OCR/parsing tools (EasyOCR, PaddleOCR, LlamaParse) and prototyped schema-controlled LLM entity extraction using Gemini and Groq (Llama 3.3 70B).</li>
+                <li><i class="fas fa-check-circle"></i> Implemented API key rotation for batch extraction experiments and loaded prototype Knowledge Graph datasets into Neo4j Aura (3,351 nodes, 4,672 relationships).</li>
+                <li><i class="fas fa-check-circle"></i> Practiced GitLab collaboration, EOS task tracking, and structured progress reporting within the R&amp;D team.</li>
+            </ul>
+            <div class="exp-proof-title">
+                <i class="fas fa-images"></i> Technical Workflow &amp; Redacted Evidence
+            </div>
+            <div class="exp-gallery">
+                <a href="images/etechs_pipeline.png" target="_blank" rel="noopener noreferrer" class="exp-gallery-item">
+                    <img src="images/etechs_pipeline.png" alt="AI Document Retrieval and Data Enrichment Pipeline">
+                    <span>AI Document Retrieval &amp; Enrichment Pipeline</span>
+                </a>
+                <a href="images/etechs_neo4j_aura.png" target="_blank" rel="noopener noreferrer" class="exp-gallery-item">
+                    <img src="images/etechs_neo4j_aura.png" alt="Neo4j Aura Knowledge Graph at ETECHS">
+                    <span>Neo4j Aura Graph Explorer (ETECHS Workspace)</span>
+                </a>
+                <a href="images/etechs_redacted_json.png" target="_blank" rel="noopener noreferrer" class="exp-gallery-item">
+                    <img src="images/etechs_redacted_json.png" alt="Redacted Cleaned JSON Chunk Schema">
+                    <span>Structured JSON Chunk Schema (Redacted)</span>
+                </a>
+                <a href="images/etechs_groq_usage.png" target="_blank" rel="noopener noreferrer" class="exp-gallery-item">
+                    <img src="images/etechs_groq_usage.png" alt="Groq Llama API Batch Extraction Activity">
+                    <span>Groq / Llama Batch Extraction Activity</span>
+                </a>
+            </div>
         </div>
     </section>
     <section id = "skills" class = "skills">
@@ -52,7 +107,7 @@
             <div class ="skill-card">
                 <i class = "fas fa-toolbox"></i>
                 <h3>Office Productivity Tools</h3>
-                <p>Word, Excel, PowerPoint (reports, tables, presentations)</p>
+                <p>Word, Excel, PowerPoint (reports, tables, presentations) — MOS Associate Certified</p>
             </div>
             <div class ="skill-card">
                 <i class = "fas fa-robot"></i>
@@ -63,6 +118,38 @@
                 <i class = "fas fa-language"></i>
                 <h3>English – Working Proficiency</h3>
                 <p>Using English for technical reading, daily communication, and learning through AI and online resources</p>
+            </div>
+        </div>
+    </section>
+    <section id="certifications" class="certifications">
+        <h2>Certifications</h2>
+        <div class="cert-card">
+            <div class="cert-image-wrap">
+                <a href="images/mos_certificate.png" target="_blank" rel="noopener noreferrer" title="View full certificate">
+                    <img src="images/mos_certificate.png" alt="Microsoft Office Specialist - Associate Certificate (Nguyen Quang Phat)" class="cert-img">
+                </a>
+            </div>
+            <div class="cert-details">
+                <span class="cert-badge">
+                    <i class="fas fa-certificate"></i> Official Microsoft Certification
+                </span>
+                <h3>Microsoft Office Specialist – Associate</h3>
+                <p class="cert-issuer">Issued by Microsoft · Verified via Certiport</p>
+                <div class="cert-tags">
+                    <span>Word 2019</span>
+                    <span>Excel 2019</span>
+                    <span>PowerPoint 2019</span>
+                </div>
+                <ul class="cert-meta">
+                    <li><i class="fas fa-calendar-check"></i> <strong>Date of Achievement:</strong> September 27, 2026</li>
+                    <li><i class="fas fa-hourglass-half"></i> <strong>Validity:</strong> 5 years from date of issue</li>
+                    <li><i class="fas fa-shield-alt"></i> <strong>Verification Code:</strong> <code>w9oE9-H9Ce</code></li>
+                </ul>
+                <div class="cert-actions">
+                    <a href="https://verify.certiport.com" target="_blank" rel="noopener noreferrer" class="cta-button">
+                        <i class="fas fa-external-link-alt"></i> Verify on Certiport
+                    </a>
+                </div>
             </div>
         </div>
     </section>

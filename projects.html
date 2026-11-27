@@ -12,7 +12,9 @@
         <a href="index.html" class="logo">Portfolio</a>
         <ul class="nav-links">
             <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
             <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#certifications">Certifications</a></li>
             <li><a href="hobby.html">Hobby</a></li>
             <li><a href="projects.html">Projects</a></li>
         </ul>
@@ -20,9 +22,106 @@
     <section class="projects-section">
         <div class="container">
             <h2>Featured Projects</h2>
+
+            <h3 class="projects-group-title">
+                <i class="fas fa-graduation-cap"></i> Graduation Project
+            </h3>
+
+            <div class="project-main-card graduation-card">
+                <div class="project-header">
+                    <div class="project-title-area">
+                        <span class="project-badge graduation-badge">
+                            <i class="fas fa-award"></i> Graduation Thesis · 2026
+                        </span>
+                        <h3>Grade 12 Biology Question Answering System (BioAI 12)</h3>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>Neo4j</span>
+                            <span>MongoDB</span>
+                            <span>Google Gemini API</span>
+                            <span>Cohere Rerank</span>
+                            <span>PaddleOCR &amp; VietOCR</span>
+                            <span>Firebase Auth</span>
+                            <span>Cloudinary</span>
+                            <span>Ragas</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/0abit/graduate-project" target="_blank" rel="noopener noreferrer" class="cta-button">
+                            <i class="fab fa-github"></i> View Source
+                        </a>
+                    </div>
+                </div>
+
+                <p class="project-desc">
+                    An end-to-end GraphRAG-based Question Answering system built to support Grade 12 Biology learning from the scanned <em>Kết nối tri thức với cuộc sống</em> textbook. Starting from raw PDF page images, the system runs a 5-phase OCR and Knowledge Graph ingestion pipeline, combines Hybrid Search (Vector + Keyword with RRF) and Cohere Rerank over Neo4j, and generates strictly source-grounded answers with verifiable textbook citations and illustrations.
+                </p>
+
+                <div class="project-gallery">
+                    <div class="gallery-item main-img">
+                        <h4><i class="fas fa-comments"></i> Chatbot User Interface (BioAI 12 Assistant)</h4>
+                        <img src="images/bioai_chatbot_ui.png" alt="BioAI 12 Chatbot User Interface">
+                    </div>
+
+                    <div class="gallery-grid">
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-project-diagram"></i> 5-Phase OCR &amp; Knowledge Graph Pipeline</h4>
+                            <img src="images/bioai_5phase_pipeline.png" alt="5-Phase Data Ingestion and Knowledge Graph Pipeline">
+                        </div>
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-network-wired"></i> Hybrid RAG Query Processing Architecture</h4>
+                            <img src="images/bioai_rag_query_flow.png" alt="Hybrid RAG Query Processing Architecture">
+                        </div>
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-exchange-alt"></i> RAG Request Sequence Diagram</h4>
+                            <img src="images/bioai_sequence_diagram.png" alt="RAG Request Sequence Diagram">
+                        </div>
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-share-nodes"></i> Neo4j Knowledge Graph (5,551 Nodes &amp; 8,313 Relationships)</h4>
+                            <img src="images/bioai_neo4j_graph.png" alt="Neo4j Knowledge Graph Explorer">
+                        </div>
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-user-shield"></i> Admin Dashboard &amp; User Role Management</h4>
+                            <img src="images/bioai_admin_ui.png" alt="BioChat Admin Dashboard">
+                        </div>
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-chart-bar"></i> Ragas Evaluation Benchmark (V1 vs V2 vs V3)</h4>
+                            <img src="images/bioai_ragas_comparison.png" alt="Ragas Evaluation Results Comparison">
+                        </div>
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-book-open"></i> Source Citation &amp; Textbook Illustration Viewer</h4>
+                            <img src="images/bioai_source_viewer.png" alt="Textbook Source Verification Viewer">
+                        </div>
+                        <div class="gallery-item">
+                            <h4><i class="fas fa-database"></i> System Database Schema (ERD)</h4>
+                            <img src="images/bioai_erd_diagram.png" alt="System Entity Relationship Diagram">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-features">
+                    <h4>Key Architecture &amp; Engineering Highlights:</h4>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> 5-phase ingestion pipeline using PaddleOCR + VietOCR, textbook-aware chunking, Gemini entity extraction, Neo4j graph loading, and 3072-dim embeddings.</li>
+                        <li><i class="fas fa-check-circle"></i> Hybrid Search combining Neo4j Vector Search and Keyword Search fused with Reciprocal Rank Fusion (RRF) and Cohere Rerank.</li>
+                        <li><i class="fas fa-check-circle"></i> Constrained answer generation with separated source panels showing textbook excerpts, page numbers, concept tags, and extracted images.</li>
+                        <li><i class="fas fa-check-circle"></i> FastAPI backend secured by Firebase Auth (User/Admin RBAC) with MongoDB persistence for chat sessions and history.</li>
+                        <li><i class="fas fa-check-circle"></i> Evaluated with Ragas across 50 Grade 12 Biology test questions (V1 Vector, V2 Hybrid, V3 Hybrid + Constrained Prompt), achieving 0.9045 Faithfulness in V3.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="projects-group-title">
+                <i class="fas fa-laptop-code"></i> Coursework Projects
+            </h3>
+
             <div class="project-main-card">
                 <div class="project-header">
                     <div class="project-title-area">
+                        <span class="project-badge coursework-badge">
+                            <i class="fas fa-code"></i> Coursework Project
+                        </span>
                         <h3>Game Console Management System</h3>
                         <div class="tech-stack">
                             <span>ASP.NET Core 9</span>
@@ -79,6 +178,9 @@
             <div class="project-main-card">
                 <div class="project-header">
                     <div class="project-title-area">
+                        <span class="project-badge coursework-badge">
+                            <i class="fas fa-code"></i> Coursework Project
+                        </span>
                         <h3>Course Management System (LMS)</h3> 
                         <div class="tech-stack">
                             <span>Raw PHP</span> 
